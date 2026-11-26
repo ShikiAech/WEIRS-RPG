@@ -83,12 +83,16 @@
     }
 
     .sinopse-campanha {
+      max-height: 230px;
       font-size: 0.9rem;
       line-height: 1.6;
       color: #cbd5e1;
       text-align: justify;
-      margin-bottom: 25px;
+      margin: 0 0 20px 0;
+      padding: 0 10px;
       flex-grow: 1;
+      overflow-y: auto;
+
     }
 
     .sinopse-campanha strong {
