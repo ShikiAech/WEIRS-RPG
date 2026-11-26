@@ -26,11 +26,19 @@
 
     /* Detalhes temáticos para diferenciar as campanhas */
     .card-campanha.othans {
-      border-top: 4px solid #8e44ad; /* Roxo Místico */
+      border-top: 4px solid #d3d9e2; 
     }
 
-    .card-campanha.jungle-jack {
-      border-top: 4px solid #27ae60; /* Verde Taverna */
+    .card-campanha.dracoris {
+      border-top: 4px solid #44a9d1; 
+    }
+
+    .card-campanha.instituto {
+      border-top: 4px solid #c9b963; 
+    }
+
+    .card-campanha.vorax {
+      border-top: 4px solid #a03030; 
     }
 
     .card-campanha:hover {
@@ -39,13 +47,23 @@
     }
 
     .card-campanha.othans:hover {
-      border-color: #8e44ad;
+      border-color: #d3d9e2;
       box-shadow: 0 10px 25px rgba(142, 68, 173, 0.15);
     }
 
-    .card-campanha.jungle-jack:hover {
-      border-color: #27ae60;
+    .card-campanha.dracoris:hover {
+      border-color: #44a9d1;
       box-shadow: 0 10px 25px rgba(39, 174, 96, 0.15);
+    }
+
+    .card-campanha.instituto:hover {
+      border-color: #c9b963;
+      box-shadow: 0 10px 25px rgba(201, 185, 99, 0.15);
+    }
+
+    .card-campanha.vorax:hover {
+      border-color: #a03030;
+      box-shadow: 0 10px 25px rgba(160, 48, 48, 0.15);
     }
 
     .emblema-campanha {

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPM - Escola de Príncipios Místicos — Weirs RPG</title>
+  <link rel="stylesheet" href="/WEIRS-RPG/css/style.css">
+  <link rel="stylesheet" href="/WEIRS-RPG/css/camp-cards.css">
+  <script src="/WEIRS-RPG/javascript/menu.js"></script>
+  <script src="/WEIRS-RPG/javascript/modal.js"></script>
+  <style>
+    .header-campanha {
+      text-align: center;
+      border-bottom: 2px solid #a03030;
+      padding-bottom: 20px;
+      margin-bottom: 40px;
+    }
+    .header-campanha h1 {
+      font-family: 'Cinzel', serif;
+      color: #a03030;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .badge-status {
+      display: inline-block;
+      padding: 4px 12px;
+      background: rgba(116, 90, 87, 0.2);
+      border: 1px solid #a03030;
+      color: #b40606;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .bloco-aviso {
+      background: rgba(174, 138, 39, 0.05);
+      border-left: 4px solid #a03030;
+      padding: 20px;
+      margin-bottom: 40px;
+      border-radius: 0 4px 4px 0;
+    }
+    .bloco-aviso h4 {
+      font-family: 'Cinzel', serif;
+      color: #a03030;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .secao-personagens {
+      margin-top: 30px;
+    }
+    .secao-personagens h3 {
+      font-family: 'Cinzel', serif;
+      color: #f39c12;
+      border-bottom: 1px solid var(--border-fantasy);
+      padding-bottom: 10px;
+      margin-bottom: 25px;
+    }
+    .grid-personagens {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card-pj {
+      background: rgba(27, 26, 25, 0.9);
+      border: 1px solid var(--border-fantasy);
+      border-radius: 4px;
+      padding: 20px;
+      transition: border-color 0.2s;
+    }
+    .card-pj:hover {
+      border-color: #a03030;
+    }
+    .nome-pj {
+      font-family: 'Cinzel', serif;
+      color: #fff;
+      font-size: 1.2rem;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .detalhe-pj {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+    .detalhe-pj strong {
+      color: #f1c40f;
+    }
+  </style>
+</head>
+<body>
+
+    <div class="container">
+      
+      <div style="margin-bottom: 30px;">
+        <a href="/WEIRS-RPG/pages/campaigns/campanhas.html" class="btn-principal" style="padding: 8px 20px; font-size: 0.85rem;">&larr; Voltar para Campanhas</a>
+      </div>
+
+      <div class="header-campanha">
+        <div class="container">
+          <div class="logo-container">
+              <img src="/WEIRS-RPG/img/logos/voraxlogo.png" alt="Vorax" class="logo-home">
+            </a>
+          </div>
+            <span class="badge-status">Campanha (Ano 502)</span>
+        </div>
+
+        <!-- Grid de Cards -->
+        <div class="camps-grid" id="campsGrid">
+          <!-- Oneshot 1 -->
+          <div class="camp-card" data-modal="modal-oneshot1">
+            <h3>📜 Capítulo 1 - 01/01/1000</h3>
+            <div class="camp-details-preview">
+              <p>Resumo!</p>
+            </div>
+            <div class="camp-meta">
+            </div>
+          </div>  
+        </div>
+        
+      <!--Personagens-->
+      <div class="secao-personagens">
+        <h3>Personagens</h3>
+        <div class="grid-personagens">
+          
+          <div class="card-pj">
+            <h4 class="nome-pj">Personagem - Jogador</h4>
+            <div class="detalhe-pj"><strong>Raça:</strong> ...</div>
+            <div class="detalhe-pj"><strong>Classe:</strong> ...</div>
+            <div class="detalhe-pj" style="margin-top: 10px; font-style: italic; color: #a6acaf;">Historia do personagem.</div>
+          </div>
+          
+        </div>
+      </div>
+
+      <!-- Capítulo 1 -->
+      <div id="modal-oneshot1" class="modal">
+        <div class="modal-content">
+          <span class="close-modal">&times;</span>
+          <div class="modal-title">Capítulo 1 - Subtítulo</div>
+          <div class="modal-date">01 de Janeiro de 1000</div>
+          <div class="modal-desc">
+            <p>
+              Ainda nada.
+            </p>
+          </div>
+        </div>
+      </div>
+
+</body>
+</html>
